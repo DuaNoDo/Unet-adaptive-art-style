@@ -1,0 +1,25 @@
+# Results and logs
+results/
+train_log.txt
+*.pth
+
+# Data (optional: ignore large data dirs)
+# data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
