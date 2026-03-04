@@ -100,6 +100,7 @@ python train.py --skip-train --data-root ./data --results-base ./results
 # 5개 모델 모두 평가
 python evaluate.py --data-root ./data --results-base ./results
 
+```
 ## 실험 인덱스 (0~4)
 
 | Index | 스타일   | 모델명                    | 설명           |
